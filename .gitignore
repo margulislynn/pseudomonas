@@ -1,0 +1,8 @@
+# ignorar tudo
+*
+
+# permitir apenas notebooks
+!*.ipynb
+
+# permitir gitignore
+!.gitignore
